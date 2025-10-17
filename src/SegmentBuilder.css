@@ -1,0 +1,266 @@
+.segment-builder {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.segment-container {
+  max-width: 500px;
+  width: 100%;
+}
+
+.save-segment-btn {
+  background-color: #3fb0ac;
+  color: white;
+  padding: 12px 32px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.save-segment-btn:hover {
+  background-color: #369690;
+}
+
+.popup-modal {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.popup-header {
+  background-color: #3fb0ac;
+  color: white;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.back-icon {
+  cursor: pointer;
+}
+
+.popup-header h2 {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.popup-body {
+  padding: 24px;
+}
+
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-label {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.text-input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.text-input:focus {
+  border-color: #3fb0ac;
+  box-shadow: 0 0 0 2px rgba(63, 176, 172, 0.1);
+}
+
+.info-text {
+  margin-bottom: 16px;
+}
+
+.info-text p {
+  font-size: 15px;
+  font-weight: 600;
+  color: #666;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.traits-legend {
+  display: flex;
+  justify-content: flex-end;
+  gap: 24px;
+  margin-bottom: 16px;
+}
+
+.trait-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.trait-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.user-trait {
+  background-color: #10b981;
+}
+
+.group-trait {
+  background-color: #ef4444;
+}
+
+.neutral-trait {
+  background-color: #9ca3af;
+}
+
+.trait-label {
+  font-size: 11px;
+  color: #888;
+}
+
+.schema-box {
+  border: 2px solid #93c5fd;
+  border-radius: 4px;
+  padding: 16px;
+  background-color: #eff6ff;
+  min-height: 150px;
+  margin-bottom: 12px;
+}
+
+.schema-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.schema-select {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: white;
+  outline: none;
+}
+
+.schema-select:focus {
+  border-color: #3fb0ac;
+}
+
+.remove-schema-btn {
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #9ca3af;
+  border-radius: 4px;
+  background-color: white;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.remove-schema-btn:hover {
+  background-color: #f9fafb;
+}
+
+.schema-dropdown-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.schema-dropdown {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: white;
+  color: #9ca3af;
+  outline: none;
+}
+
+.schema-dropdown:focus {
+  border-color: #3fb0ac;
+  color: #374151;
+}
+
+.add-schema-link {
+  color: #0372a2;
+  font-size: 13px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  margin-bottom: 32px;
+  opacity: 0.5;
+}
+
+.add-schema-link:not(:disabled) {
+  opacity: 1;
+}
+
+.add-schema-link:hover:not(:disabled) {
+  color: #025d87;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.save-btn {
+  background-color: #3fb0ac;
+  color: white;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  opacity: 0.5;
+}
+
+.save-btn:not(:disabled) {
+  opacity: 1;
+}
+
+.save-btn:hover:not(:disabled) {
+  background-color: #369690;
+}
+
+.cancel-btn {
+  color: #ef4444;
+  font-size: 14px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.cancel-btn:hover {
+  color: #dc2626;
+}
+
+/* Disabled state styles */
+.save-btn:disabled,
+.add-schema-link:disabled {
+  cursor: not-allowed;
+}
